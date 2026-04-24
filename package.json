@@ -1,0 +1,37 @@
+{
+  "name": "ts-batch-collector",
+  "version": "1.0.0",
+  "description": "Smart typed batch collector — group items by size, time window, or custom triggers. Perfect for batching API calls, DB writes, and log entries.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "batch",
+    "collector",
+    "buffer",
+    "flush",
+    "time-window",
+    "typescript",
+    "backpressure"
+  ],
+  "author": "AVA-ANT-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-batch-collector"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  }
+}
